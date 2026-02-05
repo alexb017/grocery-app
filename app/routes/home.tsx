@@ -1,18 +1,17 @@
 import type { Route } from "./+types/home";
+import Header from "~/components/header";
 
 export function meta({}: Route.MetaArgs) {
   return [
-    { title: "Grocery App" },
-    { name: "description", content: "Welcome to Grocery App!" },
+    { title: "Grocery Store" },
+    { name: "description", content: "Welcome to Grocery Store!" },
   ];
 }
 
 export default function Home() {
   return (
-    <div className="flex justify-center items-center h-screen">
-      <h1 className="scroll-m-20 text-center text-7xl text-green-950 font-comic uppercase">
-        Grocery Store
-      </h1>
+    <div className="flex flex-col items-center gap-20 w-full">
+      <Header />
     </div>
   );
 }
