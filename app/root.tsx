@@ -24,7 +24,7 @@ export const links: Route.LinksFunction = () => [
   },
   {
     rel: "stylesheet",
-    href: "https://fonts.googleapis.com/css2?family=Chewy&display=swap",
+    href: "https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&display=swap",
   },
 ];
 
