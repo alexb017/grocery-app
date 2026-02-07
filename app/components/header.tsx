@@ -9,20 +9,20 @@ import broccoli from "../assets/broccoli.png";
 
 export default function Header() {
   return (
-    <header className="flex items-center justify-center w-full max-w-7xl mx-auto h-screen">
+    <header className="flex items-center justify-center w-full max-w-7xl mx-auto py-56">
       <div className="relative">
-        <div className="absolute -top-60 -left-60">
-          <img src={banana} alt="Banana" className="w-48 h-48 drop-shadow-xl" />
+        <div className="absolute -top-40 -left-48">
+          <img src={banana} alt="Banana" className="w-40 h-40 drop-shadow-xl" />
         </div>
-        <div className="absolute top-20 -left-80">
+        <div className="absolute top-30 -left-60">
           <img
             src={broccoli}
             alt="Broccoli"
-            className="w-44 h-44 -rotate-16 drop-shadow-xl"
+            className="w-32 h-32 -rotate-16 drop-shadow-xl"
           />
         </div>
-        <div className="absolute -bottom-72 -left-40">
-          <img src={carrot} alt="Carrot" className="w-60 h-60 drop-shadow-xl" />
+        <div className="absolute -bottom-52 -left-28">
+          <img src={carrot} alt="Carrot" className="w-48 h-48 drop-shadow-xl" />
         </div>
         <div className="flex flex-col items-center gap-4">
           <p className="text-base font-semibold tracking-tighter text-gray-500">
@@ -64,17 +64,17 @@ export default function Header() {
             </ul>
           </div>
         </div>
-        <div className="absolute -top-80 right-0">
-          <img src={apple} alt="Apple" className="w-52 h-52 drop-shadow-xl" />
+        <div className="absolute -top-40 -right-40">
+          <img src={apple} alt="Apple" className="w-40 h-40 drop-shadow-xl" />
         </div>
-        <div className="absolute top-0 -right-80">
+        <div className="absolute top-10 -right-72">
           <img src={potato} alt="Potato" className="w-40 h-40 drop-shadow-xl" />
         </div>
-        <div className="absolute -bottom-64 -right-48">
+        <div className="absolute -bottom-52 -right-40">
           <img
             src={strawberry}
             alt="Strawberry"
-            className="w-80 h-80 drop-shadow-xl"
+            className="w-64 h-64 drop-shadow-xl"
           />
         </div>
       </div>
