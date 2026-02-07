@@ -12,17 +12,17 @@ export default function Header() {
     <header className="flex items-center justify-center w-full max-w-7xl mx-auto h-screen">
       <div className="relative">
         <div className="absolute -top-60 -left-60">
-          <img src={banana} alt="Banana" className="w-48 h-48" />
+          <img src={banana} alt="Banana" className="w-48 h-48 drop-shadow-xl" />
         </div>
         <div className="absolute top-20 -left-80">
           <img
             src={broccoli}
             alt="Broccoli"
-            className="w-44 h-44 -rotate-6 blur-xs"
+            className="w-44 h-44 -rotate-16 drop-shadow-xl"
           />
         </div>
         <div className="absolute -bottom-72 -left-40">
-          <img src={carrot} alt="Carrot" className="w-60 h-60" />
+          <img src={carrot} alt="Carrot" className="w-60 h-60 drop-shadow-xl" />
         </div>
         <div className="flex flex-col items-center gap-4">
           <p className="text-base font-semibold tracking-tighter text-gray-500">
@@ -65,13 +65,17 @@ export default function Header() {
           </div>
         </div>
         <div className="absolute -top-80 right-0">
-          <img src={apple} alt="Apple" className="w-52 h-52 blur-xs" />
+          <img src={apple} alt="Apple" className="w-52 h-52 drop-shadow-xl" />
         </div>
         <div className="absolute top-0 -right-80">
-          <img src={potato} alt="Potato" className="w-40 h-40" />
+          <img src={potato} alt="Potato" className="w-40 h-40 drop-shadow-xl" />
         </div>
         <div className="absolute -bottom-64 -right-48">
-          <img src={strawberry} alt="Strawberry" className="w-80 h-80" />
+          <img
+            src={strawberry}
+            alt="Strawberry"
+            className="w-80 h-80 drop-shadow-xl"
+          />
         </div>
       </div>
       <div></div>
