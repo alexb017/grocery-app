@@ -1,6 +1,5 @@
 import { Link } from "react-router";
 import { Button } from "./ui/button";
-import logo from "../assets/logo.svg";
 
 const pages = [
   { name: "Home", to: "/" },
