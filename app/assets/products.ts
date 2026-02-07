@@ -3,6 +3,8 @@ const products = [
     id: "1",
     name: "Potato",
     price: 133,
+    image_url:
+      "https://res.cloudinary.com/drbu50m1e/image/upload/v1770504264/grocery-app/potato-img_njoqgq.png",
     category: "Vegetable",
     supplier: "Fresh Farms",
     description: "A starchy tuber that is a staple food in many cultures.",
@@ -11,6 +13,8 @@ const products = [
     id: "2",
     name: "Carrot",
     price: 99,
+    image_url:
+      "https://res.cloudinary.com/drbu50m1e/image/upload/v1770504376/grocery-app/carrot-img_bbxnlu.png",
     category: "Vegetable",
     supplier: "Green Valley",
     description:
@@ -20,6 +24,8 @@ const products = [
     id: "3",
     name: "Apple",
     price: 150,
+    image_url:
+      "https://res.cloudinary.com/drbu50m1e/image/upload/v1770504402/grocery-app/green-apple-img_dm8l4t.png",
     category: "Fruit",
     supplier: "Orchard Goods",
     description:
@@ -29,6 +35,8 @@ const products = [
     id: "4",
     name: "Banana",
     price: 120,
+    image_url:
+      "https://res.cloudinary.com/drbu50m1e/image/upload/v1770504425/grocery-app/banana-img_lfjahm.png",
     category: "Fruit",
     supplier: "Tropical Traders",
     description:
@@ -38,6 +46,8 @@ const products = [
     id: "5",
     name: "Broccoli",
     price: 200,
+    image_url:
+      "https://res.cloudinary.com/drbu50m1e/image/upload/v1770504443/grocery-app/broccoli-img_t9x6lo.png",
     category: "Vegetable",
     supplier: "Healthy Harvest",
     description:
@@ -47,6 +57,8 @@ const products = [
     id: "6",
     name: "Strawberry",
     price: 250,
+    image_url:
+      "https://res.cloudinary.com/drbu50m1e/image/upload/v1770504462/grocery-app/strawberry-img_pcrkzx.png",
     category: "Fruit",
     supplier: "Berry Best",
     description:
@@ -56,6 +68,8 @@ const products = [
     id: "7",
     name: "Freshy Orange",
     price: 180,
+    image_url:
+      "https://res.cloudinary.com/drbu50m1e/image/upload/v1770504751/grocery-app/orange-img_igshix.png",
     category: "Fruit",
     supplier: "Citrus Co.",
     description:
@@ -65,6 +79,8 @@ const products = [
     id: "8",
     name: "Mango",
     price: 300,
+    image_url:
+      "https://res.cloudinary.com/drbu50m1e/image/upload/v1770504990/grocery-app/mango-img_j3dmk9.png",
     category: "Fruit",
     supplier: "Exotic Eats",
     description:
@@ -74,6 +90,8 @@ const products = [
     id: "9",
     name: "Cucumber",
     price: 110,
+    image_url:
+      "https://res.cloudinary.com/drbu50m1e/image/upload/v1770505080/grocery-app/cucumber-img_o9x97s.png",
     category: "Vegetable",
     supplier: "Cool Crops",
     description:
@@ -83,6 +101,8 @@ const products = [
     id: "10",
     name: "Grapes",
     price: 220,
+    image_url:
+      "https://res.cloudinary.com/drbu50m1e/image/upload/v1770505162/grocery-app/grapes-img_c5cvkd.png",
     category: "Fruit",
     supplier: "Vineyard Ventures",
     description:
@@ -92,6 +112,8 @@ const products = [
     id: "11",
     name: "Lettuce",
     price: 130,
+    image_url:
+      "https://res.cloudinary.com/drbu50m1e/image/upload/v1770505556/grocery-app/lettuce-img_fjambg.png",
     category: "Vegetable",
     supplier: "Fresh Farms",
     description:
@@ -101,6 +123,7 @@ const products = [
     id: "12",
     name: "Pineapple",
     price: 280,
+    image_url: "",
     category: "Fruit",
     supplier: "Tropical Traders",
     description:
@@ -110,6 +133,7 @@ const products = [
     id: "13",
     name: "Onion",
     price: 90,
+    image_url: "",
     category: "Vegetable",
     supplier: "Green Valley",
     description:
@@ -119,6 +143,7 @@ const products = [
     id: "14",
     name: "Blueberry",
     price: 260,
+    image_url: "",
     category: "Fruit",
     supplier: "Berry Best",
     description:
@@ -128,6 +153,7 @@ const products = [
     id: "15",
     name: "Milk",
     price: 80,
+    image_url: "",
     category: "Dairy",
     supplier: "Dairy Delight",
     description:
@@ -137,6 +163,7 @@ const products = [
     id: "16",
     name: "Cheese",
     price: 150,
+    image_url: "",
     category: "Dairy",
     supplier: "Cheesy Choices",
     description:
@@ -146,6 +173,7 @@ const products = [
     id: "17",
     name: "Yogurt",
     price: 100,
+    image_url: "",
     category: "Dairy",
     supplier: "Dairy Delight",
     description:
@@ -155,6 +183,7 @@ const products = [
     id: "18",
     name: "Butter",
     price: 120,
+    image_url: "",
     category: "Dairy",
     supplier: "Creamy Creations",
     description:
@@ -164,6 +193,7 @@ const products = [
     id: "19",
     name: "Eggs",
     price: 140,
+    image_url: "",
     category: "Dairy",
     supplier: "Farm Fresh",
     description:
@@ -173,6 +203,7 @@ const products = [
     id: "20",
     name: "Avocado",
     price: 230,
+    image_url: "",
     category: "Fruit",
     supplier: "Exotic Eats",
     description:
