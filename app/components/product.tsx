@@ -1,4 +1,5 @@
 import { type ProductT } from "~/lib/types";
+import { formatPrice } from "~/lib/utils";
 
 export default function Product(product: ProductT) {
   return (
@@ -14,7 +15,7 @@ export default function Product(product: ProductT) {
         />
         <div className="absolute top-1/2 right-0 -translate-y-1/2 bg-gray-500/30 backdrop-blur-md rounded-full py-2 px-3">
           <p className="text-xl text-white font-fredoka font-semibold tracking-tighter">
-            ${product.price.toFixed(2)}
+            {formatPrice(product.price)}
           </p>
         </div>
       </div>
