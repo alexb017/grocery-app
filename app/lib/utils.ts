@@ -12,3 +12,11 @@ export function formatPrice(price: number) {
     currency: "USD",
   }).format(dollars);
 }
+
+export function calculateDiscountedPrice(price: number, discount: number) {
+  if (discount <= 0 || discount >= 100) {
+    return price;
+  }
+  const discountedPrice = price - (price * discount) / 100;
+  return discountedPrice;
+}
