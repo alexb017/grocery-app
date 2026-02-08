@@ -6,4 +6,5 @@ export type ProductT = {
   category: string | null;
   supplier: string | null;
   description: string | null;
+  discount: number | null;
 };

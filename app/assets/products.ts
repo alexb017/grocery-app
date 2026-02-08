@@ -8,6 +8,7 @@ const products = [
     category: "Vegetable",
     supplier: "Fresh Farms",
     description: "A starchy tuber that is a staple food in many cultures.",
+    discount: 19,
   },
   {
     id: "2",
@@ -19,6 +20,7 @@ const products = [
     supplier: "Green Valley",
     description:
       "A root vegetable, usually orange in color, known for its sweet flavor and crunchy texture.",
+    discount: 0,
   },
   {
     id: "3",
@@ -30,6 +32,7 @@ const products = [
     supplier: "Orchard Goods",
     description:
       "A sweet, edible fruit produced by an apple tree, commonly red, green, or yellow in color.",
+    discount: 5,
   },
   {
     id: "4",
@@ -41,6 +44,7 @@ const products = [
     supplier: "Tropical Traders",
     description:
       "A long, curved fruit with a yellow skin and soft, sweet flesh inside.",
+    discount: 15,
   },
   {
     id: "5",
@@ -52,6 +56,7 @@ const products = [
     supplier: "Healthy Harvest",
     description:
       "A green vegetable with a tree-like structure, known for its high nutritional value.",
+    discount: 12,
   },
   {
     id: "6",
@@ -63,6 +68,7 @@ const products = [
     supplier: "Berry Best",
     description:
       "A red, juicy fruit with tiny seeds on its surface, known for its sweet flavor.",
+    discount: 8,
   },
   {
     id: "7",
@@ -74,6 +80,7 @@ const products = [
     supplier: "Citrus Co.",
     description:
       "A citrus fruit with a bright orange skin and juicy, sweet-tart flesh inside.",
+    discount: 12,
   },
   {
     id: "8",
@@ -85,6 +92,7 @@ const products = [
     supplier: "Exotic Eats",
     description:
       "A tropical fruit with a sweet, juicy flesh and a large seed in the center.",
+    discount: 0,
   },
   {
     id: "9",
@@ -96,6 +104,7 @@ const products = [
     supplier: "Cool Crops",
     description:
       "A long, green vegetable with a crisp texture, often used in salads and sandwiches.",
+    discount: 10,
   },
   {
     id: "10",
@@ -107,6 +116,7 @@ const products = [
     supplier: "Vineyard Ventures",
     description:
       "Small, round fruits that grow in clusters on vines, available in various colors such as green, red, and purple.",
+    discount: 5,
   },
   {
     id: "11",
@@ -118,6 +128,7 @@ const products = [
     supplier: "Fresh Farms",
     description:
       "A leafy green vegetable commonly used in salads and sandwiches for its crisp texture.",
+    discount: 0,
   },
   {
     id: "12",
@@ -128,6 +139,7 @@ const products = [
     supplier: "Tropical Traders",
     description:
       "A tropical fruit with a spiky exterior and sweet, tangy flesh inside.",
+    discount: 20,
   },
   {
     id: "13",
@@ -138,6 +150,7 @@ const products = [
     supplier: "Green Valley",
     description:
       "A bulbous vegetable known for its pungent flavor and aroma, commonly used as a base in cooking.",
+    discount: 0,
   },
   {
     id: "14",
@@ -148,6 +161,7 @@ const products = [
     supplier: "Berry Best",
     description:
       "A small, round fruit with a deep blue color, known for its sweet taste and high antioxidant content.",
+    discount: 10,
   },
   {
     id: "15",
@@ -158,6 +172,7 @@ const products = [
     supplier: "Dairy Delight",
     description:
       "A nutritious liquid produced by mammals, commonly consumed as a beverage and used in cooking and baking.",
+    discount: 0,
   },
   {
     id: "16",
@@ -168,6 +183,7 @@ const products = [
     supplier: "Cheesy Choices",
     description:
       "A dairy product made from curdled or cultured milk, available in various flavors and textures.",
+    discount: 15,
   },
   {
     id: "17",
@@ -178,6 +194,7 @@ const products = [
     supplier: "Dairy Delight",
     description:
       "A creamy dairy product made by fermenting milk with beneficial bacteria, often enjoyed as a snack or breakfast item.",
+    discount: 5,
   },
   {
     id: "18",
@@ -188,6 +205,7 @@ const products = [
     supplier: "Creamy Creations",
     description:
       "A solid dairy product made by churning cream, commonly used in cooking, baking, and as a spread.",
+    discount: 0,
   },
   {
     id: "19",
@@ -198,6 +216,7 @@ const products = [
     supplier: "Farm Fresh",
     description:
       "A versatile food product laid by female birds, commonly used in cooking and baking.",
+    discount: 0,
   },
   {
     id: "20",
@@ -208,6 +227,7 @@ const products = [
     supplier: "Exotic Eats",
     description:
       "A creamy-textured fruit with a rich flavor, often used in salads, spreads, and smoothies.",
+    discount: 10,
   },
 ];
 
