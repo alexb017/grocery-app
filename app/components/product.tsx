@@ -1,27 +1,44 @@
 import { type ProductT } from "~/lib/types";
 import { formatPrice } from "~/lib/utils";
+import { Link } from "react-router";
+import { Button } from "./ui/button";
+import { Plus } from "lucide-react";
 
 export default function Product(product: ProductT) {
   return (
-    <div className="flex flex-col items-center border-b-2 border-gray-300 rounded-4xl pb-4">
-      <h2 className="text-xl text-green-950 font-semibold tracking-tighter">
-        {product.name}
-      </h2>
-      <div className="relative">
+    <div className="relative">
+      <Link
+        to={`/products/${product.id}`}
+        className="flex flex-col items-start bg-gray-100 rounded-4xl p-4"
+      >
+        {/* <h2 className="text-2xl text-green-950 font-fredoka font-semibold tracking-tighter">
+          {formatPrice(product.price)}
+        </h2> */}
         <img
           src={product.image_url}
           alt={product.name}
           className="h-48 w-48 object-cover drop-shadow-xl"
         />
-        <div className="absolute top-1/2 right-0 -translate-y-1/2 bg-gray-500/30 backdrop-blur-md rounded-full py-2 px-3">
-          <p className="text-xl text-white font-fredoka font-semibold tracking-tighter">
+        <div className="absolute top-1/3 right-4 -translate-y-1/2 flex items-center h-9 bg-green-800 rounded-full px-4">
+          <p className="text-xl text-yellow-400 font-fredoka font-semibold tracking-tighter">
             {formatPrice(product.price)}
           </p>
         </div>
+        <h2 className="text-xl text-green-950 leading-5 font-semibold tracking-tighter">
+          {product.name}
+        </h2>
+        <p className="text-sm text-gray-400 leading-3.5 tracking-tighter">
+          {product.category}
+        </p>
+      </Link>
+      <div className="absolute bottom-4 right-4 z-10">
+        <Button
+          size="sm"
+          className="text-sm font-semibold tracking-tighter rounded-full cursor-pointer text-green-950 hover:text-white bg-gray-200 hover:scale-105 border-none shadow-none"
+        >
+          <Plus />
+        </Button>
       </div>
-      <p className="text-sm font-semibold text-gray-400 tracking-tighter">
-        {product.supplier}
-      </p>
     </div>
   );
 }
