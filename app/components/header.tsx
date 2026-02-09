@@ -9,10 +9,10 @@ export default function Header() {
   return (
     <header className="flex items-center justify-center w-full max-w-4xl mt-52 mb-20 px-4">
       <div className="relative">
-        <div className="absolute top-16 -left-10">
+        <div className="absolute top-16 -left-12">
           <img src={banana} alt="Banana" className="w-32 h-32 drop-shadow-xl" />
         </div>
-        <div className="absolute top-8 left-40">
+        <div className="absolute top-6 left-44">
           <img
             src={broccoli}
             alt="Broccoli"
@@ -23,7 +23,7 @@ export default function Header() {
           <p className="text-base font-semibold tracking-tighter text-gray-500">
             Welcome to our store!
           </p>
-          <h1 className="scroll-m-20 text-center text-8xl text-green-950 font-fredoka font-semibold tracking-tighter">
+          <h1 className="scroll-m-20 text-center text-8xl text-green-950 font-dynapuff font-semibold tracking-tighter">
             Grocery Store
           </h1>
           <p className="text-center text-base font-semibold tracking-tighter text-gray-500 max-w-md">
@@ -59,7 +59,7 @@ export default function Header() {
             </ul>
           </div>
         </div>
-        <div className="absolute top-20 right-32">
+        <div className="absolute top-20 right-36">
           <img src={apple} alt="Apple" className="w-20 h-20 drop-shadow-xl" />
         </div>
         <div className="absolute bottom-0 right-0">

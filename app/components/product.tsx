@@ -30,7 +30,7 @@ export default function Product(product: ProductT) {
           className="h-48 w-48 object-cover drop-shadow-xl"
         />
         <div className="absolute top-1/2 right-4 -translate-y-1/2 flex items-center h-9 bg-green-800 rounded-full px-4">
-          <p className="text-xl text-yellow-400 font-fredoka font-semibold tracking-tighter">
+          <p className="text-xl text-yellow-400 font-dynapuff font-semibold tracking-tighter">
             {formatPrice(discountedPrice)}
             <small className="text-xs">/kg</small>
           </p>

@@ -15,7 +15,7 @@ export default function Navbar() {
         <div className="col-span-1 self-center">
           <Link
             to="/"
-            className="flex items-center gap-2 text-3xl text-green-950 font-fredoka font-semibold tracking-tighter"
+            className="flex items-center gap-2 text-3xl text-green-950 font-dynapuff font-semibold tracking-tighter"
           >
             <svg
               width="30"
@@ -64,7 +64,7 @@ export default function Navbar() {
         <div className="col-span-1 col-start-3 justify-self-end">
           <Button
             asChild
-            className="text-base font-semibold font-fredoka text-white bg-green-950 hover:bg-green-950 hover:scale-105 rounded-full shadow-none border-none"
+            className="text-base font-semibold font-dynapuff text-white bg-green-950 hover:bg-green-950 hover:scale-105 rounded-full shadow-none border-none"
           >
             <Link to="/cart">Bag (0)</Link>
           </Button>
